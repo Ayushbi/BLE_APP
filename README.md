@@ -14,13 +14,11 @@ A cross-platform Flutter Bluetooth Low Energy (BLE) utility app for scanning nea
 - **Source Code:** [GitHub Repository](https://github.com/Ayushbi/BLE_APP)
 <!-- - **20-Second App Walkthrough:** [Watch Video Demo](<video-demo-url>) -->
 
-<!--
 ## App Screenshots
-| Nearby BLE Scanner | Connected Device View | Media & File Share Prototype |
-| :---: | :---: | :---: |
-| <img src="screenshots/screen1.png" width="220" alt="Nearby BLE Devices" /> | <img src="screenshots/screen2.png" width="220" alt="BLE Device Connection" /> | <img src="screenshots/screen3.png" width="220" alt="File Selection Prototype" /> |
--->
 
+| Available Devices | Connected Device | Share (Prototype) |
+| :---: | :---: | :---: |
+| <img src="images/available_devices.jpg" width="220" alt="Available BLE Devices" /> | <img src="images/connected.jpg" width="220" alt="Connected BLE Device" /> | <img src="images/share.jpg" width="220" alt="Share Feature Prototype" /> |
 ---
 
 ## Core Features
